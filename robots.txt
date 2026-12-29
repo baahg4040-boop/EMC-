@@ -1,2 +1,4 @@
 User-agent: *
 Allow: /
+
+Sitemap: https://baahg4040-boop.github.io/EMC-/sitemap.xml
