@@ -40,31 +40,34 @@ nav b img{width:40px;height:40px;border-radius:8px;background:#fff}a{color:inher
 img{max-width:100%;display:block;width:100%;height:auto}
 .hero{background:linear-gradient(135deg,var(--navy),var(--blue));color:#fff;display:grid;gap:32px;padding:48px 20px;align-items:center;justify-items:center}
 .hero .w{padding:0;max-width:620px}.hero p{font-size:1.15rem;color:#e4e7fb}
-.hero>img{max-width:620px;height:auto;border-radius:18px;border:5px solid #fff;box-shadow:0 18px 40px #0006}
+.hero>img{max-width:420px;height:auto;border-radius:18px;border:5px solid #fff;box-shadow:0 18px 40px #0006}
 @media(min-width:900px){.hero{grid-template-columns:1fr 1fr;gap:48px;padding:72px max(20px,calc((100% - 1100px)/2))}}
 .btn{display:inline-block;background:var(--gold);color:var(--navy);padding:13px 26px;border-radius:40px;text-decoration:none;font-weight:600;transition:transform .2s}.btn:hover{transform:translateY(-3px)}a.wa{background:#0b6e4f;color:#fff}
 .grid{display:grid;gap:28px 22px;grid-template-columns:repeat(auto-fit,minmax(min(290px,100%),1fr))}
 figure{margin:0}figure img{border-radius:14px;box-shadow:0 10px 24px #17205c33}figcaption{padding-top:10px;font-weight:600;text-align:center}
+figure.tall{grid-column:1/-1;justify-self:center;width:100%;max-width:440px}
+#classrooms .grid{grid-template-columns:repeat(auto-fit,minmax(min(420px,100%),1fr))}
 .band{background:var(--soft)}.visit{background:var(--navy);color:#fff}.visit h2{color:var(--gold)}
 #achievement{text-align:center}#achievement h2::after{margin-inline:auto}#ict-lab{text-align:center}#ict-lab h2::after{margin-inline:auto}#ict-lab p{font-size:clamp(1.2rem,3vw,1.7rem);margin:0}.lab-icon{display:block;width:clamp(90px,18vw,130px);height:auto;margin:0 auto 18px}.trophy{display:block;width:clamp(90px,18vw,130px);height:auto;margin:0 auto 18px}#achievement p{font-size:clamp(1.2rem,3vw,1.7rem);margin:0}
 footer{background:var(--navy);color:#fff;border-top:4px solid var(--gold);padding:28px 0;text-align:center}
 @keyframes bounce{0%,100%{translate:0 0}50%{translate:0 -10px}}
 @media(prefers-reduced-motion:no-preference){
-.trophy{animation:bounce 2.4s cubic-bezier(.45,0,.4,1) infinite}
+.trophy,.hero>img,figure img{animation:bounce 2.4s cubic-bezier(.45,0,.4,1) infinite}
+figure:nth-child(3n+2) img{animation-delay:-.8s}figure:nth-child(3n) img{animation-delay:-1.6s}
 figure img{transition:scale .25s}figure:hover img{scale:1.04}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 @media(max-width:600px){nav{display:grid;grid-template-columns:repeat(3,auto);justify-content:space-between;gap:2px 8px}nav b{grid-column:1/-1}nav a{font-size:.85rem}section{padding:44px 0}html{scroll-padding-top:calc(132px + env(safe-area-inset-top,0px))}}
 </style></head><body>
 <header><nav class="w"><b><img src="favicon-192.png" alt="" width="40" height="40">EMC - School</b><a href="#about">About</a><a href="#classrooms">Classrooms</a><a href="#life">School life</a><a href="#graduation">Graduation</a><a href="#admissions">Admissions</a><a href="#visit">Visit</a></nav></header>
 <main>
-<div class="hero"><div class="w"><h1>Learning and play in Dodowa</h1><p>Excel Montessori Centre is a school where children learn together in class, on stage and out in the yard.</p><a class="btn" href="#admissions">Ask about admission</a></div><img src="images/five-proud-graduates-standing-in-caps-and-gowns.jpg" alt="Five proud graduates standing in caps and gowns" width="1200" height="540" fetchpriority="high"></div>
+<div class="hero"><div class="w"><h1>Learning and play in Dodowa</h1><p>Excel Montessori Centre is a school where children learn together in class, on stage and out in the yard.</p><a class="btn" href="#admissions">Ask about admission</a></div><img src="images/smiling-graduate-holding-her-certificate-scroll.jpg" alt="Smiling graduate in cap and gown holding her certificate scroll" width="720" height="1082" fetchpriority="high"></div>
 <section id="achievement" class="visit"><div class="w"><svg class="trophy" viewBox="0 0 120 120" role="img" aria-label="Gold trophy"><path fill="none" stroke="#f2b926" stroke-width="8" d="M33 22H14c0 24 10 36 28 38M87 22h19c0 24-10 36-28 38"/><path fill="#f2b926" d="M30 10h60v34c0 19-13 32-24 35v13h14v10H40V92h14V79C43 76 30 63 30 44z"/><rect fill="#d99a0b" x="28" y="102" width="64" height="12" rx="3"/><path fill="#fff" d="m60 24 5 11 12 1-9 8 3 12-11-6-11 6 3-12-9-8 12-1z"/></svg><h2>Our achievement</h2><p><strong>Best performing school in the BECE 2026 in the Shai Osudoku District.</strong></p></div></section>
 <section id="ict-lab" class="band"><div class="w"><svg class="lab-icon" viewBox="0 0 120 100" aria-hidden="true"><rect x="10" y="8" width="100" height="66" rx="8" fill="#2b3694"/><rect x="18" y="16" width="84" height="50" rx="3" fill="#dfe3fb"/><path fill="none" stroke="#2b3694" stroke-width="6" stroke-linecap="round" d="M44 30 32 41l12 11M76 30l12 11-12 11M65 27 55 55"/><path fill="#f2b926" d="M50 74h20l5 13H45zM32 87h56v8H32z"/></svg><h2>Our major facility</h2><p><strong>A complete ICT lab to facilitate learning.</strong></p></div></section>
 <section id="about"><div class="w"><h2>About our school</h2><p><strong>We stand for excellence.</strong></p><p>Our days mix lessons with movement, teamwork and performance, from morning activities and quiz contests to drill practice and graduation day.</p></div></section>
 <section id="classrooms" class="band"><div class="w"><h2>In the classroom</h2><div class="grid">
 <figure><img src="images/pupils-in-blue-uniforms-at-their-desks.jpg" alt="Pupils in blue uniforms at their desks" width="1200" height="540" loading="lazy" decoding="async"><figcaption>Lessons</figcaption></figure>
 <figure><img src="images/a-man-standing-and-speaking-to-pupils-at-their-desks.jpg" alt="A man standing and speaking to pupils at their desks" width="1200" height="540" loading="lazy" decoding="async"><figcaption>Learning together</figcaption></figure>
-<figure><img src="images/pupils-at-desks-with-food-containers-and-exercise-books.jpg" alt="Pupils at desks with food containers and exercise books" width="1200" height="540" loading="lazy" decoding="async"><figcaption>Break for a meal</figcaption></figure>
+<figure class="tall"><img src="images/two-pupils-in-chef-hats-with-their-cupcakes.jpg" alt="Two pupils in chef hats and aprons showing their cupcakes" width="720" height="878" loading="lazy" decoding="async"><figcaption>Baking class</figcaption></figure>
 </div></div></section>
 <section id="life"><div class="w"><h2>School life</h2><div class="grid">
 <figure><img src="images/pupils-in-orange-and-yellow-shirts-dancing-in-the-school-yard.jpg" alt="Pupils in orange and yellow shirts dancing in the school yard" width="1600" height="720" loading="lazy" decoding="async"><figcaption>Morning dance</figcaption></figure>
