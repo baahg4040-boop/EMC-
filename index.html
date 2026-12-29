@@ -50,8 +50,9 @@ figure{margin:0}figure img{border-radius:14px;box-shadow:0 10px 24px #17205c33}f
 footer{background:var(--navy);color:#fff;border-top:4px solid var(--gold);padding:28px 0;text-align:center}
 @keyframes bounce{0%,100%{translate:0 0}50%{translate:0 -10px}}
 @media(prefers-reduced-motion:no-preference){
-.trophy{animation:bounce 2.4s cubic-bezier(.45,0,.4,1) infinite}
-figure img{transition:scale .25s}figure:hover img{scale:1.04}}
+.hero>img,figure img,.trophy{animation:bounce 2.4s cubic-bezier(.45,0,.4,1) infinite;transition:scale .25s}
+figure:nth-child(3n+2) img{animation-delay:-.8s}figure:nth-child(3n) img{animation-delay:-1.6s}
+figure:hover img{scale:1.04}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 @media(max-width:600px){nav{display:grid;grid-template-columns:repeat(3,auto);justify-content:space-between;gap:2px 8px}nav b{grid-column:1/-1}nav a{font-size:.85rem}section{padding:44px 0}html{scroll-padding-top:calc(132px + env(safe-area-inset-top,0px))}}
 </style></head><body>
